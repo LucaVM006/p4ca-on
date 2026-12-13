@@ -6,7 +6,8 @@ public class DispararBala5 : MonoBehaviour
     GameObject posInicial;
     GameObject cruceta;
     Rigidbody rb;
-    public int fuerza = 50;
+    float fuerza = 0;
+    float tiempoInicial;
 
     void Start()
     {
@@ -16,6 +17,26 @@ public class DispararBala5 : MonoBehaviour
 
     private void OnMouseDown()
     {
+        tiempoInicial = Time.time;
+    }
+
+    private void OnMouseUp()
+    {
+        float pulsado = Time.time - tiempoInicial;
+
+        fuerza = pulsado * 100 / 5;
+
+        if (fuerza > 100)
+        {
+            fuerza = 100;
+        }
+        if (fuerza < 20)
+        {
+            fuerza = 20;
+        }
+
+        GameManager5.CalculoPotencia(fuerza);
+
         GameObject bala = Instantiate(prefabBala, posInicial.transform.position, Quaternion.identity);
 
         bala.name = "bala";

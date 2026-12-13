@@ -5,6 +5,7 @@ public class GameManager5 : MonoBehaviour
 {
     static public GameObject numBalasText;
     static public GameObject numDianasText;
+    static public GameObject numPotenciaText;
     static int numBalas = 0;
     static int numDianas = 0;
     public GameObject prefabDiana;
@@ -14,6 +15,8 @@ public class GameManager5 : MonoBehaviour
     {
         numBalasText = GameObject.Find("numBalasText");
         numDianasText = GameObject.Find("numDianasText");
+        numPotenciaText = GameObject.Find("numPotenciaText");
+        CalculoPotencia(0);
         CrearDiana();
     }
     void Update()
@@ -46,5 +49,11 @@ public class GameManager5 : MonoBehaviour
     {
         int posicion = Random.Range(0, posicionesDianas.Length);
         Instantiate(prefabDiana, posicionesDianas[posicion].transform.position, prefabDiana.transform.rotation);
+    }
+
+    static public void CalculoPotencia(float potencia)
+    {
+        TextMeshProUGUI textoTMP = numPotenciaText.GetComponent<TextMeshProUGUI>();
+        textoTMP.text = "Potencia: " + potencia.ToString();
     }
 }
