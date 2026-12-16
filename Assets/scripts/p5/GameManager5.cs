@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class GameManager5 : MonoBehaviour
 {
+    static public UnityEngine.UI.Slider sliderPotencia;
     static public GameObject numBalasText;
     static public GameObject numDianasText;
     static public GameObject numPotenciaText;
@@ -16,6 +17,7 @@ public class GameManager5 : MonoBehaviour
         numBalasText = GameObject.Find("numBalasText");
         numDianasText = GameObject.Find("numDianasText");
         numPotenciaText = GameObject.Find("numPotenciaText");
+        sliderPotencia = GameObject.Find("sliderPotencia").GetComponent<UnityEngine.UI.Slider>();
         CalculoPotencia(0);
         CrearDiana();
     }
@@ -55,5 +57,7 @@ public class GameManager5 : MonoBehaviour
     {
         TextMeshProUGUI textoTMP = numPotenciaText.GetComponent<TextMeshProUGUI>();
         textoTMP.text = "Potencia: " + potencia.ToString();
+
+        sliderPotencia.value = potencia;
     }
 }

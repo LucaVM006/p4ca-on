@@ -49,4 +49,13 @@ public class DispararBala5 : MonoBehaviour
 
         GameManager5.IncNumBalas();
     }
+    public void PulsarBoton()
+    {
+        OnMouseDown();
+    }
+
+    public void SoltarBoton()
+    {
+        OnMouseUp();
+    }
 }
