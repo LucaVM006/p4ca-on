@@ -56,7 +56,7 @@ public class GameManager5 : MonoBehaviour
     static public void CalculoPotencia(float potencia)
     {
         TextMeshProUGUI textoTMP = numPotenciaText.GetComponent<TextMeshProUGUI>();
-        textoTMP.text = "Potencia: " + potencia.ToString();
+        textoTMP.text = "Potencia: " + ((int)potencia).ToString();
 
         sliderPotencia.value = potencia;
     }
