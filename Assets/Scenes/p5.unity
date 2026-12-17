@@ -405,7 +405,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1740,7 +1740,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2085,7 +2085,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1793429329
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2367,7 +2367,6 @@ GameObject:
   - component: {fileID: 2093270240}
   - component: {fileID: 2093270239}
   - component: {fileID: 2093270238}
-  - component: {fileID: 2093270242}
   m_Layer: 0
   m_Name: boton3
   m_TagString: Untagged
@@ -2468,21 +2467,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2093270242
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2093270237}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 385b7f28ca1e120459a619c7eacaa2e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BalaAleatoria
-  prefabBala: {fileID: 6063174882507519362, guid: 2f577083b6349ed4cab78124d75f8d30, type: 3}
-  posInicial: {fileID: 725794009}
-  diana: {fileID: 4421582507036697438, guid: 743fd35889308fa45952ba18e9d4a368, type: 3}
 --- !u!1 &2102305676
 GameObject:
   m_ObjectHideFlags: 0

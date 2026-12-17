@@ -24,7 +24,7 @@ public class DispararBala5 : MonoBehaviour
     {
         float pulsado = Time.time - tiempoInicial;
 
-        fuerza = pulsado * 100 / 5;
+        fuerza = pulsado * 100 / 2;
 
         if (fuerza > 100)
         {
