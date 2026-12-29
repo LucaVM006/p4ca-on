@@ -121,7 +121,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1908556672678983323}
-  - component: {fileID: 664691764262664607}
   m_Layer: 0
   m_Name: Cruceta
   m_TagString: Untagged
@@ -149,23 +148,6 @@ Transform:
   - {fileID: 5741069519118633797}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &664691764262664607
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3278086251632456712}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b6ad3c478cf3fbd4880ba578a3b88f89, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoverCruceta
-  velocidad: 5
-  limiteIzquierdo: -6
-  limiteDerecho: 6
-  limiteInferior: 1
-  limiteSuperior: 6
 --- !u!1 &3889472848575413123
 GameObject:
   m_ObjectHideFlags: 0
