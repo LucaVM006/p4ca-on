@@ -280,7 +280,7 @@ GameObject:
   m_Layer: 0
   m_Name: GameManager6
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: -964228994112308473, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -293,7 +293,7 @@ Transform:
   m_GameObject: {fileID: 134874504}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.68709, y: 0.1, z: -6.36304}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -318,13 +318,6 @@ MonoBehaviour:
   textoResultadoFinal: {fileID: 1684201579}
   prefabDiana: {fileID: 4421582507036697438, guid: b03560ed84c732e4397fbc1cd62a42ca, type: 3}
   dianaActual: {fileID: 0}
-  limiteIzquierdo: -8
-  limiteDerecho: 8
-  limiteInferior: 1
-  limiteSuperior: 8
-  posicionZ: 8
-  tiempoInicial: 20
-  tiempoExtra: 3
 --- !u!1 &145071527
 GameObject:
   m_ObjectHideFlags: 0
@@ -358,8 +351,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.25}
   m_AnchorMax: {x: 1, y: 0.75}
-  m_AnchoredPosition: {x: -5, y: 0}
-  m_SizeDelta: {x: -20, y: 0}
+  m_AnchoredPosition: {x: -7.5, y: 0}
+  m_SizeDelta: {x: -15, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &183970965
 GameObject:

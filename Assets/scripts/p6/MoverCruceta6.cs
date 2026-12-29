@@ -7,7 +7,6 @@ public class MoverCruceta6 : MonoBehaviour
     public float limiteDerecho = 6;
     public float limiteInferior = 1;
     public float limiteSuperior = 8;
-
     float posicionZ;
 
     void Start()
@@ -18,9 +17,7 @@ public class MoverCruceta6 : MonoBehaviour
     void Update()
     {
         if (GameManager6.partidaTerminada)
-        {
             return;
-        }
 
         float movimientoX = 0;
         float movimientoY = 0;

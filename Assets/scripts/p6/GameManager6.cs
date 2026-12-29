@@ -48,9 +48,7 @@ public class GameManager6 : MonoBehaviour
             tiempoRestante -= Time.deltaTime;
 
             if (tiempoRestante < 0)
-            {
                 tiempoRestante = 0;
-            }
 
             ActualizarTemporizador();
         }
@@ -58,13 +56,6 @@ public class GameManager6 : MonoBehaviour
         {
             TerminarPartida();
         }
-    }
-
-    static public void ResetearBalas()
-    {
-        numBalas = 0;
-        TextMeshProUGUI textoTMP = numBalasText.GetComponent<TextMeshProUGUI>();
-        textoTMP.text = numBalas.ToString();
     }
 
     static public void IncNumBalas()
@@ -110,9 +101,7 @@ public class GameManager6 : MonoBehaviour
     public void TerminarPartida()
     {
         if (partidaTerminada)
-        {
             return;
-        }
 
         partidaTerminada = true;
 
@@ -122,20 +111,15 @@ public class GameManager6 : MonoBehaviour
         cruceta.SetActive(false);
 
         if (dianaActual != null)
-        {
             Destroy(dianaActual);
-        }
-        panelResultados.SetActive(true);
 
+        panelResultados.SetActive(true);
         textoDianasFinal.text = "Dianas: " + numDianas;
         textoBalasFinal.text = "Balas: " + numBalas;
-
         float precision = 0;
 
         if (numBalas > 0)
-        {
             precision = (float)numDianas / numBalas * 100;
-        }
 
         textoPrecisionFinal.text = "Acierto: " + ((int)precision).ToString() + "%";
 
