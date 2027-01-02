@@ -4,6 +4,12 @@ using UnityEngine.UI;
 
 public class GameManager6 : MonoBehaviour
 {
+    public AudioClip sonidoDisparo;
+    public AudioClip sonidoAcierto;
+    public AudioClip musicaVictoria;
+    public AudioClip musicaDerrota;
+    AudioSource audioSource;
+    static GameManager6 instancia;
     static public Slider sliderPotencia;
     static public GameObject numBalasText;
     static public GameObject numDianasText;
@@ -25,17 +31,29 @@ public class GameManager6 : MonoBehaviour
     float limiteSuperior = 8;
     float posicionZ = 8;
     float tiempoInicial = 20;
-    float tiempoExtra = 3;
+    public float tiempoExtra = 3;
     float tiempoRestante;
 
     void Start()
     {
+        instancia = this;
+        audioSource = GetComponent<AudioSource>();
         partidaTerminada = false;
         numBalasText = GameObject.Find("numBalasText");
         numDianasText = GameObject.Find("numDianasText");
         numPotenciaText = GameObject.Find("numPotenciaText");
         temporizadorText = GameObject.Find("temporizadorText");
         sliderPotencia = GameObject.Find("sliderPotencia").GetComponent<Slider>();
+        if (Menu.dificil)
+        {
+            tiempoInicial = 15;
+            tiempoExtra = 1;
+        }
+        else
+        {
+            tiempoInicial = 20;
+            tiempoExtra = 3;
+        }
         tiempoRestante = tiempoInicial;
         ActualizarTemporizador();
         CalculoPotencia(0);
@@ -126,10 +144,32 @@ public class GameManager6 : MonoBehaviour
         if (numDianas > 10 && precision > 50)
         {
             textoResultadoFinal.text = "VICTORIA";
+            Victoria();
         }
         else
         {
             textoResultadoFinal.text = "DERROTA";
+            Derrota();
         }
+    }
+
+    static public void Disparo()
+    {
+        instancia.audioSource.PlayOneShot(instancia.sonidoDisparo);
+    }
+
+    static public void Acierto()
+    {
+        instancia.audioSource.PlayOneShot(instancia.sonidoAcierto);
+    }
+
+    static public void Victoria()
+    {
+        instancia.audioSource.PlayOneShot(instancia.musicaVictoria);
+    }
+
+    static public void Derrota()
+    {
+        instancia.audioSource.PlayOneShot(instancia.musicaDerrota);
     }
 }

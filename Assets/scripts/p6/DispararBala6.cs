@@ -29,7 +29,7 @@ public class DispararBala6 : MonoBehaviour
             return;
 
         float pulsado = Time.time - tiempoInicial;
-        fuerza = pulsado * 100 / 2;
+        fuerza = pulsado * 100;
 
         if (fuerza > 100)
             fuerza = 100;
@@ -44,6 +44,7 @@ public class DispararBala6 : MonoBehaviour
         Vector3 direccion = cruceta.transform.position - posInicial.transform.position;
         rb.AddForce(direccion * fuerza);
         GameManager6.IncNumBalas();
+        GameManager6.Disparo();
     }
     public void PulsarBoton()
     {

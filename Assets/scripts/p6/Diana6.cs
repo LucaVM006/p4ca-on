@@ -16,8 +16,10 @@ public class Diana6 : MonoBehaviour
         if (collision.gameObject.name == "bala")
         {
             Destroy(collision.gameObject);
-            GameObject.Find("GameManager6").GetComponent<GameManager6>().CrearDiana();
-            GameObject.Find("GameManager6").GetComponent<GameManager6>().AñadirTiempo(3);
+            GameManager6.Acierto();
+            GameManager6 gm = GameObject.Find("GameManager6").GetComponent<GameManager6>();
+            gm.CrearDiana();
+            gm.AñadirTiempo(gm.tiempoExtra);
             Destroy(gameObject);
             GameManager6.IncNumDianas();
         }
